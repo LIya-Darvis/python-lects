@@ -1001,7 +1001,7 @@
     },
     {
         "booking_uuid": "d6d35322-7c26-4a40-81de-8b7fe6cf5440",
-        "guest": null,
+        "guest": "Myles",
         "room_type": "Семейный",
         "check_in_date": "27.10.2026",
         "nights": 2,
@@ -1011,7 +1011,7 @@
     },
     {
         "booking_uuid": "940657a9-c252-47b2-b225-98a90d528737",
-        "guest": null,
+        "guest": "Myles",
         "room_type": "Смежный",
         "check_in_date": "27.10.2026",
         "nights": 1,
