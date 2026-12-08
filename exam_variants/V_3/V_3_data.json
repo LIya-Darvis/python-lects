@@ -1,0 +1,3002 @@
+[
+    {
+        "flight_uuid": "d7268bb1-cd97-4447-87b7-ae47cea4d475",
+        "flight_number": 14,
+        "airline": "SkyForge Airlines",
+        "origin": "London",
+        "destination": "Lima",
+        "departure_date": "13.10.2026",
+        "delay_minutes": 32,
+        "passengers": 104
+    },
+    {
+        "flight_uuid": "9bb97708-ccf5-4f62-945f-a169b47cf44e",
+        "flight_number": 13,
+        "airline": "NovaWing",
+        "origin": "Paris",
+        "destination": "Bogotá",
+        "departure_date": "19.02.2026",
+        "delay_minutes": 81,
+        "passengers": 107
+    },
+    {
+        "flight_uuid": "1ffc48b3-3938-4693-a815-a08570051d68",
+        "flight_number": 49,
+        "airline": "BlueOrbit Airways",
+        "origin": "Berlin",
+        "destination": "Santiago",
+        "departure_date": "22.07.2026",
+        "delay_minutes": 41,
+        "passengers": 94
+    },
+    {
+        "flight_uuid": "c7de0d9b-ceab-421d-888e-2a4aa4434226",
+        "flight_number": 24,
+        "airline": "IronClad Air",
+        "origin": "Madrid",
+        "destination": "Dubai",
+        "departure_date": "15.05.2026",
+        "delay_minutes": 110,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "c7ea7672-7146-4aae-93b4-96bd25527d6a",
+        "flight_number": 17,
+        "airline": "LumenJet",
+        "origin": "Rome",
+        "destination": "Doha",
+        "departure_date": "10.10.2026",
+        "delay_minutes": 99,
+        "passengers": 53
+    },
+    {
+        "flight_uuid": "0f620f26-8a3f-46de-98a1-3610575aa63d",
+        "flight_number": 30,
+        "airline": "CrestLine Aviation",
+        "origin": "Amsterdam",
+        "destination": "Riyadh",
+        "departure_date": "15.04.2026",
+        "delay_minutes": 77,
+        "passengers": 100
+    },
+    {
+        "flight_uuid": "8309f4bc-6cda-40c8-a88f-6542282fcac7",
+        "flight_number": 21,
+        "airline": "Zephyr Pacific",
+        "origin": "Vienna",
+        "destination": "Tel Aviv",
+        "departure_date": "04.10.2026",
+        "delay_minutes": 32,
+        "passengers": 81
+    },
+    {
+        "flight_uuid": "50a544bc-adad-49d0-99e0-3294a9448b60",
+        "flight_number": 3,
+        "airline": "Aurora Skies",
+        "origin": "Zurich",
+        "destination": "Mumbai",
+        "departure_date": "06.04.2026",
+        "delay_minutes": 68,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "f0c0652c-1530-4f1f-830e-e44f8af8aa1c",
+        "flight_number": 22,
+        "airline": "FalconBridge Air",
+        "origin": "Stockholm",
+        "destination": "Delhi",
+        "departure_date": "14.11.2026",
+        "delay_minutes": 77,
+        "passengers": 85
+    },
+    {
+        "flight_uuid": "cfff0d55-feb6-487f-8cfa-83771df95f51",
+        "flight_number": 12,
+        "airline": "NorthPulse Airlines",
+        "origin": "Oslo",
+        "destination": "Bangkok",
+        "departure_date": "28.01.2026",
+        "delay_minutes": 53,
+        "passengers": 35
+    },
+    {
+        "flight_uuid": "6777b4b2-b00e-4b6a-ab2b-8f3372c9d9d4",
+        "flight_number": 10,
+        "airline": "SilverArc Airways",
+        "origin": "Copenhagen",
+        "destination": "Singapore",
+        "departure_date": "28.03.2026",
+        "delay_minutes": 37,
+        "passengers": 34
+    },
+    {
+        "flight_uuid": "78acc62b-165b-44e2-ac9e-3d75686b4722",
+        "flight_number": 50,
+        "airline": "Vantage Air",
+        "origin": "Helsinki",
+        "destination": "Kuala Lumpur",
+        "departure_date": "17.03.2026",
+        "delay_minutes": 93,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "22f047a8-d0f6-42a2-94dc-dd9e7b07c523",
+        "flight_number": 2,
+        "airline": "CloudHaven Airlines",
+        "origin": "Dublin",
+        "destination": "Jakarta",
+        "departure_date": "26.01.2026",
+        "delay_minutes": 106,
+        "passengers": 109
+    },
+    {
+        "flight_uuid": "b00c3111-5c84-4fca-838b-16f8e173c830",
+        "flight_number": 6,
+        "airline": "TitanWing",
+        "origin": "Lisbon",
+        "destination": "Manila",
+        "departure_date": "17.11.2026",
+        "delay_minutes": 109,
+        "passengers": 116
+    },
+    {
+        "flight_uuid": "240427f6-1124-4a19-b62f-054bfacb4ef4",
+        "flight_number": 12,
+        "airline": "EmberJet",
+        "origin": "Prague",
+        "destination": "Hong Kong",
+        "departure_date": "20.11.2026",
+        "delay_minutes": 43,
+        "passengers": 118
+    },
+    {
+        "flight_uuid": "0c33b20b-0df9-408d-8cd1-8ec72105dd0a",
+        "flight_number": 33,
+        "airline": "Stratos Link",
+        "origin": "Warsaw",
+        "destination": "Seoul",
+        "departure_date": "25.09.2026",
+        "delay_minutes": 8,
+        "passengers": 77
+    },
+    {
+        "flight_uuid": "7d96a3e8-afda-4cac-a3cd-1c9a86ff99c6",
+        "flight_number": 47,
+        "airline": "HarborLine Air",
+        "origin": "Budapest",
+        "destination": "Tokyo",
+        "departure_date": "21.08.2026",
+        "delay_minutes": 95,
+        "passengers": 47
+    },
+    {
+        "flight_uuid": "6009a101-a958-4501-9d12-5ae3498de0d6",
+        "flight_number": 35,
+        "airline": "Meridian Flight Co.",
+        "origin": "Athens",
+        "destination": "Osaka",
+        "departure_date": "01.05.2026",
+        "delay_minutes": 110,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "6608cc4f-6749-4b9d-9e5f-4dcbc69f9eaf",
+        "flight_number": 15,
+        "airline": "ApexSky Airlines",
+        "origin": "Istanbul",
+        "destination": "Beijing",
+        "departure_date": "13.05.2026",
+        "delay_minutes": 93,
+        "passengers": 78
+    },
+    {
+        "flight_uuid": "814a61c2-59a7-4d80-a457-bb0be3518b93",
+        "flight_number": 32,
+        "airline": "CrystalRoute Airways",
+        "origin": "Moscow",
+        "destination": "Shanghai",
+        "departure_date": "05.07.2026",
+        "delay_minutes": 92,
+        "passengers": 78
+    },
+    {
+        "flight_uuid": "707f18ac-9722-435e-9132-1b2230bf1beb",
+        "flight_number": 8,
+        "airline": "Aurora Skies",
+        "origin": "New York",
+        "destination": "Sydney",
+        "departure_date": "11.01.2026",
+        "delay_minutes": 118,
+        "passengers": 36
+    },
+    {
+        "flight_uuid": "d7a8ab6b-e85c-4ba0-87a5-46b848498b71",
+        "flight_number": 5,
+        "airline": "FalconBridge Air",
+        "origin": "Los Angeles",
+        "destination": "Melbourne",
+        "departure_date": "13.02.2026",
+        "delay_minutes": 4,
+        "passengers": 46
+    },
+    {
+        "flight_uuid": "8a5a7f60-4746-4bae-a168-e1b82a0cc40b",
+        "flight_number": 3,
+        "airline": "NorthPulse Airlines",
+        "origin": "Chicago",
+        "destination": "Auckland",
+        "departure_date": "08.03.2026",
+        "delay_minutes": 32,
+        "passengers": 44
+    },
+    {
+        "flight_uuid": "18f0e6ff-9a00-4f75-8250-ce60ffc09212",
+        "flight_number": 38,
+        "airline": "SilverArc Airways",
+        "origin": "Miami",
+        "destination": "Johannesburg",
+        "departure_date": "08.02.2026",
+        "delay_minutes": 77,
+        "passengers": 59
+    },
+    {
+        "flight_uuid": "6cb9a1c0-64bf-46f1-a723-40ad17dea499",
+        "flight_number": 47,
+        "airline": "Vantage Air",
+        "origin": "Toronto",
+        "destination": "Cape Town",
+        "departure_date": "03.10.2026",
+        "delay_minutes": 39,
+        "passengers": 46
+    },
+    {
+        "flight_uuid": "aa91e971-16ff-493c-b36f-ea9e0d5decf6",
+        "flight_number": 27,
+        "airline": "IronClad Air",
+        "origin": "Vancouver",
+        "destination": "Cairo",
+        "departure_date": "12.07.2026",
+        "delay_minutes": 115,
+        "passengers": 62
+    },
+    {
+        "flight_uuid": "bf2ddd59-d364-4417-8812-8cc6fce79dfd",
+        "flight_number": 12,
+        "airline": "LumenJet",
+        "origin": "Mexico City",
+        "destination": "Nairobi",
+        "departure_date": "24.01.2026",
+        "delay_minutes": 28,
+        "passengers": 47
+    },
+    {
+        "flight_uuid": "1820d16a-140b-4254-a340-adce5f10a0d8",
+        "flight_number": 18,
+        "airline": "SilverArc Airways",
+        "origin": "São Paulo",
+        "destination": "Casablanca",
+        "departure_date": "10.06.2026",
+        "delay_minutes": 26,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "7ce02b15-d2a4-4b7c-aacf-22a6b85f19fd",
+        "flight_number": 36,
+        "airline": "Vantage Air",
+        "origin": "Rio de Janeiro",
+        "destination": "Lagos",
+        "departure_date": "10.09.2026",
+        "delay_minutes": 76,
+        "passengers": 84
+    },
+    {
+        "flight_uuid": "e6f99163-2236-41bb-b3bb-5bbc525c09a6",
+        "flight_number": 25,
+        "airline": "CloudHaven Airlines",
+        "origin": "Buenos Aires",
+        "destination": "Addis Ababa",
+        "departure_date": "10.06.2026",
+        "delay_minutes": 107,
+        "passengers": 64
+    },
+    {
+        "flight_uuid": "aca28b0d-4987-4996-ad79-43220985c153",
+        "flight_number": 44,
+        "airline": "TitanWing",
+        "origin": "Rome",
+        "destination": "Cairo",
+        "departure_date": "13.06.2026",
+        "delay_minutes": 26,
+        "passengers": 100
+    },
+    {
+        "flight_uuid": "0d4a7464-36cf-45b1-a5ca-8caff3cc0e2c",
+        "flight_number": 26,
+        "airline": "EmberJet",
+        "origin": "Amsterdam",
+        "destination": "Nairobi",
+        "departure_date": "05.04.2026",
+        "delay_minutes": 36,
+        "passengers": 81
+    },
+    {
+        "flight_uuid": "d14169dd-2e3c-45bf-8a87-c83231d8431b",
+        "flight_number": 8,
+        "airline": "BlueOrbit Airways",
+        "origin": "Vienna",
+        "destination": "Casablanca",
+        "departure_date": "01.05.2026",
+        "delay_minutes": 92,
+        "passengers": 66
+    },
+    {
+        "flight_uuid": "7e4ef528-7b01-4d9b-83bd-a8a921ce4fc2",
+        "flight_number": 18,
+        "airline": "IronClad Air",
+        "origin": "Zurich",
+        "destination": "Lagos",
+        "departure_date": "11.11.2026",
+        "delay_minutes": 24,
+        "passengers": 41
+    },
+    {
+        "flight_uuid": "97aa3126-9173-4436-9761-74d1dd235848",
+        "flight_number": 20,
+        "airline": "LumenJet",
+        "origin": "Stockholm",
+        "destination": "Addis Ababa",
+        "departure_date": "09.02.2026",
+        "delay_minutes": 91,
+        "passengers": 94
+    },
+    {
+        "flight_uuid": "0d0ed1de-c6cf-4bd0-a8ab-d9265d872331",
+        "flight_number": 20,
+        "airline": "CrestLine Aviation",
+        "origin": "Oslo",
+        "destination": "Manila",
+        "departure_date": "09.06.2026",
+        "delay_minutes": 10,
+        "passengers": 72
+    },
+    {
+        "flight_uuid": "56588971-ff28-4384-ba91-d1745b6936a5",
+        "flight_number": 44,
+        "airline": "Zephyr Pacific",
+        "origin": "Copenhagen",
+        "destination": "Hong Kong",
+        "departure_date": "03.03.2026",
+        "delay_minutes": 42,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "9e7a3d29-3877-48cb-87ee-8d85abeb5f4c",
+        "flight_number": 43,
+        "airline": "Aurora Skies",
+        "origin": "Helsinki",
+        "destination": "Seoul",
+        "departure_date": "08.07.2026",
+        "delay_minutes": 82,
+        "passengers": 62
+    },
+    {
+        "flight_uuid": "324db987-d934-4a8d-a28b-1b1e1edc789c",
+        "flight_number": 16,
+        "airline": "FalconBridge Air",
+        "origin": "Dublin",
+        "destination": "Tokyo",
+        "departure_date": "10.10.2026",
+        "delay_minutes": 94,
+        "passengers": 110
+    },
+    {
+        "flight_uuid": "19910c57-f8d0-4249-8d4f-c659be1c22cc",
+        "flight_number": 49,
+        "airline": "NorthPulse Airlines",
+        "origin": "Lisbon",
+        "destination": "Osaka",
+        "departure_date": "13.07.2026",
+        "delay_minutes": 62,
+        "passengers": 116
+    },
+    {
+        "flight_uuid": "bf5b43dc-cbd3-4893-aa65-e63bd70f8db0",
+        "flight_number": 13,
+        "airline": "SilverArc Airways",
+        "origin": "Prague",
+        "destination": "Beijing",
+        "departure_date": "08.11.2026",
+        "delay_minutes": 53,
+        "passengers": 105
+    },
+    {
+        "flight_uuid": "90eeaf1e-6e99-4d2f-927d-3bf0d42d3610",
+        "flight_number": 44,
+        "airline": "SkyForge Airlines",
+        "origin": "Oslo",
+        "destination": "Shanghai",
+        "departure_date": "16.11.2026",
+        "delay_minutes": 86,
+        "passengers": 40
+    },
+    {
+        "flight_uuid": "7b225e46-2ef7-4cae-bebd-725680b5b458",
+        "flight_number": 39,
+        "airline": "NovaWing",
+        "origin": "Copenhagen",
+        "destination": "Sydney",
+        "departure_date": "06.03.2026",
+        "delay_minutes": 91,
+        "passengers": 79
+    },
+    {
+        "flight_uuid": "e731e95e-8c89-4751-a7a8-10b2ab888a76",
+        "flight_number": 11,
+        "airline": "BlueOrbit Airways",
+        "origin": "Helsinki",
+        "destination": "Melbourne",
+        "departure_date": "09.09.2026",
+        "delay_minutes": 73,
+        "passengers": 112
+    },
+    {
+        "flight_uuid": "70dfb101-7aba-4916-85fa-ce864337672b",
+        "flight_number": 23,
+        "airline": "IronClad Air",
+        "origin": "Dublin",
+        "destination": "Auckland",
+        "departure_date": "05.09.2026",
+        "delay_minutes": 35,
+        "passengers": 117
+    },
+    {
+        "flight_uuid": "a298a84c-d3be-44e4-8c18-772ecceff281",
+        "flight_number": 14,
+        "airline": "TitanWing",
+        "origin": "Lisbon",
+        "destination": "Johannesburg",
+        "departure_date": "06.09.2026",
+        "delay_minutes": 50,
+        "passengers": 44
+    },
+    {
+        "flight_uuid": "a6bb5642-87d5-42df-8316-c150a2804f4e",
+        "flight_number": 44,
+        "airline": "EmberJet",
+        "origin": "Prague",
+        "destination": "Beijing",
+        "departure_date": "27.06.2026",
+        "delay_minutes": 45,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "70a76978-7e48-4186-af22-573b777ffd7f",
+        "flight_number": 42,
+        "airline": "Stratos Link",
+        "origin": "Warsaw",
+        "destination": "Shanghai",
+        "departure_date": "10.04.2026",
+        "delay_minutes": 22,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "a6460f05-6916-48fe-a3a6-e4d9f92c12cd",
+        "flight_number": 37,
+        "airline": "HarborLine Air",
+        "origin": "Budapest",
+        "destination": "Sydney",
+        "departure_date": "16.02.2026",
+        "delay_minutes": 54,
+        "passengers": 106
+    },
+    {
+        "flight_uuid": "7ba8c6ad-438a-4b53-8a7b-450bc40aee91",
+        "flight_number": 38,
+        "airline": "Meridian Flight Co.",
+        "origin": "Athens",
+        "destination": "Bogotá",
+        "departure_date": "26.01.2026",
+        "delay_minutes": 4,
+        "passengers": 69
+    },
+    {
+        "flight_uuid": "6169aa02-c4cc-4923-9867-f48dd15f0eb0",
+        "flight_number": 16,
+        "airline": "ApexSky Airlines",
+        "origin": "Istanbul",
+        "destination": "Santiago",
+        "departure_date": "11.02.2026",
+        "delay_minutes": 35,
+        "passengers": 87
+    },
+    {
+        "flight_uuid": "cc3aa2f4-3567-465e-a243-39d29fa00e60",
+        "flight_number": 4,
+        "airline": "Aurora Skies",
+        "origin": "Moscow",
+        "destination": "Dubai",
+        "departure_date": "23.03.2026",
+        "delay_minutes": 7,
+        "passengers": 82
+    },
+    {
+        "flight_uuid": "50f50c65-8112-48e0-af8b-7082e33c3ecb",
+        "flight_number": 46,
+        "airline": "FalconBridge Air",
+        "origin": "New York",
+        "destination": "Doha",
+        "departure_date": "03.06.2026",
+        "delay_minutes": 44,
+        "passengers": 35
+    },
+    {
+        "flight_uuid": "7df4985d-4706-4096-92b6-e1f82504939c",
+        "flight_number": 21,
+        "airline": "NorthPulse Airlines",
+        "origin": "Los Angeles",
+        "destination": "Riyadh",
+        "departure_date": "30.08.2026",
+        "delay_minutes": 71,
+        "passengers": 45
+    },
+    {
+        "flight_uuid": "f149b070-4bd2-409a-93d8-3317f2eab22f",
+        "flight_number": 22,
+        "airline": "SilverArc Airways",
+        "origin": "Chicago",
+        "destination": "Tel Aviv",
+        "departure_date": "07.05.2026",
+        "delay_minutes": 23,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "833bf0b3-4126-404a-a940-5b4804fa1e0b",
+        "flight_number": 4,
+        "airline": "Vantage Air",
+        "origin": "Miami",
+        "destination": "Mumbai",
+        "departure_date": "01.08.2026",
+        "delay_minutes": 50,
+        "passengers": 72
+    },
+    {
+        "flight_uuid": "ce373540-a70f-4e3b-ad99-7a1ab6405c48",
+        "flight_number": 14,
+        "airline": "CloudHaven Airlines",
+        "origin": "Athens",
+        "destination": "Delhi",
+        "departure_date": "29.04.2026",
+        "delay_minutes": 69,
+        "passengers": 91
+    },
+    {
+        "flight_uuid": "596a9a67-7f4a-432e-aeba-497728bc4ec1",
+        "flight_number": 34,
+        "airline": "TitanWing",
+        "origin": "Istanbul",
+        "destination": "Casablanca",
+        "departure_date": "11.07.2026",
+        "delay_minutes": 78,
+        "passengers": 105
+    },
+    {
+        "flight_uuid": "49f6a6ef-da2e-46ff-9891-225ce0d3feb6",
+        "flight_number": 39,
+        "airline": "EmberJet",
+        "origin": "Moscow",
+        "destination": "Lagos",
+        "departure_date": "20.11.2026",
+        "delay_minutes": 23,
+        "passengers": 47
+    },
+    {
+        "flight_uuid": "1d7601d0-f122-49fd-93a2-1f1a8cc23e3e",
+        "flight_number": 28,
+        "airline": "IronClad Air",
+        "origin": "Istanbul",
+        "destination": "Addis Ababa",
+        "departure_date": "20.10.2026",
+        "delay_minutes": 32,
+        "passengers": 54
+    },
+    {
+        "flight_uuid": "3a79a9e8-3523-4c7e-aee2-52b7ec2d2116",
+        "flight_number": 39,
+        "airline": "LumenJet",
+        "origin": "Moscow",
+        "destination": "Manila",
+        "departure_date": "22.08.2026",
+        "delay_minutes": 57,
+        "passengers": 90
+    },
+    {
+        "flight_uuid": "a0d199b3-9bb8-4a4d-a42d-c8fe717606eb",
+        "flight_number": 47,
+        "airline": "CrestLine Aviation",
+        "origin": "New York",
+        "destination": "Hong Kong",
+        "departure_date": "30.11.2026",
+        "delay_minutes": 85,
+        "passengers": 111
+    },
+    {
+        "flight_uuid": "7a048cf0-2aec-49b1-8068-4067fe154abf",
+        "flight_number": 20,
+        "airline": "Zephyr Pacific",
+        "origin": "Los Angeles",
+        "destination": "Seoul",
+        "departure_date": "26.01.2026",
+        "delay_minutes": 9,
+        "passengers": 42
+    },
+    {
+        "flight_uuid": "cb4290f4-2ebf-47bd-8774-10b9ba40eccb",
+        "flight_number": 34,
+        "airline": "Aurora Skies",
+        "origin": "Chicago",
+        "destination": "Tokyo",
+        "departure_date": "29.03.2026",
+        "delay_minutes": 34,
+        "passengers": 95
+    },
+    {
+        "flight_uuid": "c73bc772-58c3-4a4c-863d-8f92129b5265",
+        "flight_number": 48,
+        "airline": "FalconBridge Air",
+        "origin": "Miami",
+        "destination": "Osaka",
+        "departure_date": "08.11.2026",
+        "delay_minutes": 89,
+        "passengers": 40
+    },
+    {
+        "flight_uuid": "7bdf17b9-acf6-45f7-bd64-ad2475d41ac1",
+        "flight_number": 26,
+        "airline": "Aurora Skies",
+        "origin": "Athens",
+        "destination": "Beijing",
+        "departure_date": "17.06.2026",
+        "delay_minutes": 54,
+        "passengers": 101
+    },
+    {
+        "flight_uuid": "3bc50ce7-19fe-4246-bdb1-490db2d6537d",
+        "flight_number": 32,
+        "airline": "FalconBridge Air",
+        "origin": "Istanbul",
+        "destination": "Shanghai",
+        "departure_date": "31.05.2026",
+        "delay_minutes": 61,
+        "passengers": 53
+    },
+    {
+        "flight_uuid": "90ac1797-089e-430d-b0b9-e95c09416e4f",
+        "flight_number": 20,
+        "airline": "NorthPulse Airlines",
+        "origin": "Moscow",
+        "destination": "Shanghai",
+        "departure_date": "08.01.2026",
+        "delay_minutes": 6,
+        "passengers": 71
+    },
+    {
+        "flight_uuid": "d1523846-5d71-4ba8-b7e5-cf6a315532e4",
+        "flight_number": 28,
+        "airline": "SilverArc Airways",
+        "origin": "New York",
+        "destination": "Sydney",
+        "departure_date": "23.04.2026",
+        "delay_minutes": 67,
+        "passengers": 112
+    },
+    {
+        "flight_uuid": "78b4bb96-11bb-42c3-92c1-d842519f3532",
+        "flight_number": 50,
+        "airline": "SkyForge Airlines",
+        "origin": "Los Angeles",
+        "destination": "Melbourne",
+        "departure_date": "03.08.2026",
+        "delay_minutes": 9,
+        "passengers": 38
+    },
+    {
+        "flight_uuid": "8fb9281b-f5c4-48ac-bb5a-11b3515a4004",
+        "flight_number": 11,
+        "airline": "NovaWing",
+        "origin": "Chicago",
+        "destination": "Auckland",
+        "departure_date": "25.05.2026",
+        "delay_minutes": 74,
+        "passengers": 34
+    },
+    {
+        "flight_uuid": "ce825450-aa00-4cae-be25-9685c1e4b096",
+        "flight_number": 15,
+        "airline": "BlueOrbit Airways",
+        "origin": "Miami",
+        "destination": "Jakarta",
+        "departure_date": "23.11.2026",
+        "delay_minutes": 107,
+        "passengers": 104
+    },
+    {
+        "flight_uuid": "d922cead-eb4d-4562-8486-cda133c83b31",
+        "flight_number": 44,
+        "airline": "IronClad Air",
+        "origin": "Toronto",
+        "destination": "Manila",
+        "departure_date": "24.05.2026",
+        "delay_minutes": 15,
+        "passengers": 63
+    },
+    {
+        "flight_uuid": "f6c6382e-8dd2-402a-b286-c0f1f1ae1e3f",
+        "flight_number": 3,
+        "airline": "TitanWing",
+        "origin": "Vancouver",
+        "destination": "Hong Kong",
+        "departure_date": "11.11.2026",
+        "delay_minutes": 107,
+        "passengers": 97
+    },
+    {
+        "flight_uuid": "b6d5c505-f144-4382-b7c3-acb9295a58f6",
+        "flight_number": 43,
+        "airline": "IronClad Air",
+        "origin": "Mexico City",
+        "destination": "Seoul",
+        "departure_date": "03.07.2026",
+        "delay_minutes": 38,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "b5e16054-88dd-4dfe-b30d-301d89ac0db9",
+        "flight_number": 34,
+        "airline": "LumenJet",
+        "origin": "São Paulo",
+        "destination": "Tokyo",
+        "departure_date": "22.03.2026",
+        "delay_minutes": 95,
+        "passengers": 87
+    },
+    {
+        "flight_uuid": "b41acf56-1271-4a77-b70d-7f24e59939ac",
+        "flight_number": 42,
+        "airline": "SilverArc Airways",
+        "origin": "Rio de Janeiro",
+        "destination": "Osaka",
+        "departure_date": "27.08.2026",
+        "delay_minutes": 88,
+        "passengers": 108
+    },
+    {
+        "flight_uuid": "988caa1b-4975-434a-be62-0f53429125b0",
+        "flight_number": 14,
+        "airline": "Vantage Air",
+        "origin": "Buenos Aires",
+        "destination": "Beijing",
+        "departure_date": "27.03.2026",
+        "delay_minutes": 10,
+        "passengers": 71
+    },
+    {
+        "flight_uuid": "ad597050-c908-45bd-acb0-71351c868510",
+        "flight_number": 31,
+        "airline": "CloudHaven Airlines",
+        "origin": "Rome",
+        "destination": "Shanghai",
+        "departure_date": "13.07.2026",
+        "delay_minutes": 21,
+        "passengers": 50
+    },
+    {
+        "flight_uuid": "784c4c8d-d28e-4452-bac7-32a75ff5b958",
+        "flight_number": 39,
+        "airline": "TitanWing",
+        "origin": "Amsterdam",
+        "destination": "Sydney",
+        "departure_date": "14.10.2026",
+        "delay_minutes": 9,
+        "passengers": 110
+    },
+    {
+        "flight_uuid": "7c376d9a-f184-48dc-aad6-4af9cbc001d9",
+        "flight_number": 28,
+        "airline": "EmberJet",
+        "origin": "Vienna",
+        "destination": "Melbourne",
+        "departure_date": "25.04.2026",
+        "delay_minutes": 73,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "3d26f295-d9e1-4503-95f1-06f3ecdd17d4",
+        "flight_number": 23,
+        "airline": "BlueOrbit Airways",
+        "origin": "Zurich",
+        "destination": "Auckland",
+        "departure_date": "10.09.2026",
+        "delay_minutes": 92,
+        "passengers": 47
+    },
+    {
+        "flight_uuid": "84dd4cfc-11dd-4429-bfc2-6c1fa2160728",
+        "flight_number": 38,
+        "airline": "IronClad Air",
+        "origin": "Stockholm",
+        "destination": "Johannesburg",
+        "departure_date": "01.11.2026",
+        "delay_minutes": 86,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "18eb06dc-95c9-4cf1-b8da-499b761aa29e",
+        "flight_number": 30,
+        "airline": "LumenJet",
+        "origin": "Oslo",
+        "destination": "Cape Town",
+        "departure_date": "19.05.2026",
+        "delay_minutes": 15,
+        "passengers": 88
+    },
+    {
+        "flight_uuid": "496c6eac-f2b6-40ec-85c8-1565c6fd428b",
+        "flight_number": 49,
+        "airline": "CrestLine Aviation",
+        "origin": "Copenhagen",
+        "destination": "Cairo",
+        "departure_date": "09.04.2026",
+        "delay_minutes": 26,
+        "passengers": 32
+    },
+    {
+        "flight_uuid": "887d6752-7e45-42b6-85b8-76584d07d9de",
+        "flight_number": 37,
+        "airline": "Zephyr Pacific",
+        "origin": "Helsinki",
+        "destination": "Sydney",
+        "departure_date": "09.09.2026",
+        "delay_minutes": 106,
+        "passengers": 108
+    },
+    {
+        "flight_uuid": "0b739cf4-f693-4f7c-b63a-07f2efd385a4",
+        "flight_number": 1,
+        "airline": "Aurora Skies",
+        "origin": "Dublin",
+        "destination": "Melbourne",
+        "departure_date": "19.05.2026",
+        "delay_minutes": 102,
+        "passengers": 82
+    },
+    {
+        "flight_uuid": "e4102bb0-5133-46e0-a187-11475bd3e39e",
+        "flight_number": 13,
+        "airline": "FalconBridge Air",
+        "origin": "Lisbon",
+        "destination": "Auckland",
+        "departure_date": "24.09.2026",
+        "delay_minutes": 55,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "6b1e40bd-756e-4775-9630-f49953650336",
+        "flight_number": 35,
+        "airline": "NorthPulse Airlines",
+        "origin": "Prague",
+        "destination": "Johannesburg",
+        "departure_date": "18.07.2026",
+        "delay_minutes": 61,
+        "passengers": 37
+    },
+    {
+        "flight_uuid": "cf091135-8aea-4079-aaf0-5a215955f46e",
+        "flight_number": 40,
+        "airline": "HarborLine Air",
+        "origin": "Oslo",
+        "destination": "Cape Town",
+        "departure_date": "06.11.2026",
+        "delay_minutes": 50,
+        "passengers": 55
+    },
+    {
+        "flight_uuid": "178ae03c-2b0a-4515-9611-2791be67e571",
+        "flight_number": 15,
+        "airline": "Meridian Flight Co.",
+        "origin": "Copenhagen",
+        "destination": "Cairo",
+        "departure_date": "07.01.2026",
+        "delay_minutes": 118,
+        "passengers": 34
+    },
+    {
+        "flight_uuid": "b321684c-bfe3-4b24-9df8-15191379ea23",
+        "flight_number": 46,
+        "airline": "ApexSky Airlines",
+        "origin": "Helsinki",
+        "destination": "Nairobi",
+        "departure_date": "05.04.2026",
+        "delay_minutes": 104,
+        "passengers": 76
+    },
+    {
+        "flight_uuid": "abd13929-4ef9-41eb-b6c7-c8eafb845cc0",
+        "flight_number": 14,
+        "airline": "Aurora Skies",
+        "origin": "Dublin",
+        "destination": "Casablanca",
+        "departure_date": "13.10.2026",
+        "delay_minutes": 28,
+        "passengers": 58
+    },
+    {
+        "flight_uuid": "fcbd434d-c71a-4543-811c-32da2727187f",
+        "flight_number": 28,
+        "airline": "FalconBridge Air",
+        "origin": "Lisbon",
+        "destination": "Lagos",
+        "departure_date": "18.06.2026",
+        "delay_minutes": 105,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "5e0d3b00-c7c6-41d2-aff0-bfe79a67f38b",
+        "flight_number": 24,
+        "airline": "NorthPulse Airlines",
+        "origin": "Prague",
+        "destination": "Riyadh",
+        "departure_date": "02.05.2026",
+        "delay_minutes": 68,
+        "passengers": 117
+    },
+    {
+        "flight_uuid": "9c5525a3-a280-452a-ba6c-f3a4dd018dd2",
+        "flight_number": 32,
+        "airline": "SilverArc Airways",
+        "origin": "Warsaw",
+        "destination": "Tel Aviv",
+        "departure_date": "21.02.2026",
+        "delay_minutes": 95,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "e4b99223-a8f9-495b-bf8b-4b023eccb875",
+        "flight_number": 43,
+        "airline": "Vantage Air",
+        "origin": "Budapest",
+        "destination": "Mumbai",
+        "departure_date": "20.04.2026",
+        "delay_minutes": 52,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "2baeaa38-6b92-41c8-add3-03217f1a47b3",
+        "flight_number": 45,
+        "airline": "CloudHaven Airlines",
+        "origin": "Athens",
+        "destination": "Delhi",
+        "departure_date": "23.02.2026",
+        "delay_minutes": 50,
+        "passengers": 60
+    },
+    {
+        "flight_uuid": "09401f6f-5b25-48ba-8807-ec0b1b611989",
+        "flight_number": 29,
+        "airline": "TitanWing",
+        "origin": "Istanbul",
+        "destination": "Bangkok",
+        "departure_date": "02.04.2026",
+        "delay_minutes": 41,
+        "passengers": 88
+    },
+    {
+        "flight_uuid": "5b632246-caf4-459c-a91f-e0ad25ee3288",
+        "flight_number": 10,
+        "airline": "EmberJet",
+        "origin": "Moscow",
+        "destination": "Singapore",
+        "departure_date": "21.10.2026",
+        "delay_minutes": 80,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "d6d35322-7c26-4a40-81de-8b7fe6cf5440",
+        "flight_number": 40,
+        "airline": "Zephyr Pacific",
+        "origin": "New York",
+        "destination": "Kuala Lumpur",
+        "departure_date": "28.05.2026",
+        "delay_minutes": 115,
+        "passengers": 51
+    },
+    {
+        "flight_uuid": "940657a9-c252-47b2-b225-98a90d528737",
+        "flight_number": 21,
+        "airline": "Aurora Skies",
+        "origin": "Los Angeles",
+        "destination": "Jakarta",
+        "departure_date": "09.08.2026",
+        "delay_minutes": 84,
+        "passengers": 102
+    },
+    {
+        "flight_uuid": "52cba579-66c4-4052-bee7-381052f3d142",
+        "flight_number": 46,
+        "airline": "FalconBridge Air",
+        "origin": "Chicago",
+        "destination": "Manila",
+        "departure_date": "14.06.2026",
+        "delay_minutes": 114,
+        "passengers": 99
+    },
+    {
+        "flight_uuid": "fc5967d7-ccf0-426e-bebd-c465e7fa183f",
+        "flight_number": 32,
+        "airline": "NorthPulse Airlines",
+        "origin": "Miami",
+        "destination": "Hong Kong",
+        "departure_date": "13.05.2026",
+        "delay_minutes": 27,
+        "passengers": 70
+    },
+    {
+        "flight_uuid": "94224362-afb8-4f31-92f0-6a81f6a1a1f6",
+        "flight_number": 35,
+        "airline": "HarborLine Air",
+        "origin": "Athens",
+        "destination": "Seoul",
+        "departure_date": "03.08.2026",
+        "delay_minutes": 65,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "0059220b-a4b2-44cf-908e-23f0e3ae70a2",
+        "flight_number": 42,
+        "airline": "Meridian Flight Co.",
+        "origin": "Istanbul",
+        "destination": "Tokyo",
+        "departure_date": "19.02.2026",
+        "delay_minutes": 20,
+        "passengers": 31
+    },
+    {
+        "flight_uuid": "7625ec6d-3030-4a91-aafb-68846081cf2c",
+        "flight_number": 25,
+        "airline": "ApexSky Airlines",
+        "origin": "Moscow",
+        "destination": "Osaka",
+        "departure_date": "09.08.2026",
+        "delay_minutes": 85,
+        "passengers": 105
+    },
+    {
+        "flight_uuid": "0b6bc70b-e8b1-4403-9613-256b8ae48aac",
+        "flight_number": 42,
+        "airline": "Aurora Skies",
+        "origin": "Chicago",
+        "destination": "Beijing",
+        "departure_date": "02.09.2026",
+        "delay_minutes": 81,
+        "passengers": 107
+    },
+    {
+        "flight_uuid": "196cbbd6-00f6-452e-abdc-bfcaa1b58478",
+        "flight_number": 15,
+        "airline": "FalconBridge Air",
+        "origin": "Miami",
+        "destination": "Shanghai",
+        "departure_date": "04.02.2026",
+        "delay_minutes": 85,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "5fcd8348-329c-4b81-952c-fcc2644acab7",
+        "flight_number": 12,
+        "airline": "HarborLine Air",
+        "origin": "Toronto",
+        "destination": "Sydney",
+        "departure_date": "17.07.2026",
+        "delay_minutes": 91,
+        "passengers": 106
+    },
+    {
+        "flight_uuid": "66451eac-7c51-41ba-882e-0b061f391385",
+        "flight_number": 1,
+        "airline": "Meridian Flight Co.",
+        "origin": "Vancouver",
+        "destination": "Cape Town",
+        "departure_date": "05.02.2026",
+        "delay_minutes": 40,
+        "passengers": 81
+    },
+    {
+        "flight_uuid": "bec0189a-b67e-4510-b734-f848f991146e",
+        "flight_number": 19,
+        "airline": "ApexSky Airlines",
+        "origin": "Mexico City",
+        "destination": "Cairo",
+        "departure_date": "13.06.2026",
+        "delay_minutes": 91,
+        "passengers": 78
+    },
+    {
+        "flight_uuid": "5f579aed-f4de-45ed-9b5b-5e044e97e756",
+        "flight_number": 8,
+        "airline": "Aurora Skies",
+        "origin": "São Paulo",
+        "destination": "Nairobi",
+        "departure_date": "11.06.2026",
+        "delay_minutes": 103,
+        "passengers": 35
+    },
+    {
+        "flight_uuid": "27b96877-309e-4d9d-9037-f1c3ba737ba1",
+        "flight_number": 50,
+        "airline": "FalconBridge Air",
+        "origin": "Rio de Janeiro",
+        "destination": "Casablanca",
+        "departure_date": "06.09.2026",
+        "delay_minutes": 114,
+        "passengers": 51
+    },
+    {
+        "flight_uuid": "62801656-9761-4f11-9d32-36542559fd11",
+        "flight_number": 47,
+        "airline": "NorthPulse Airlines",
+        "origin": "Buenos Aires",
+        "destination": "Lagos",
+        "departure_date": "26.06.2026",
+        "delay_minutes": 34,
+        "passengers": 70
+    },
+    {
+        "flight_uuid": "b90692f7-56fe-4668-9e62-3eaaee5c8410",
+        "flight_number": 25,
+        "airline": "SilverArc Airways",
+        "origin": "Rome",
+        "destination": "Addis Ababa",
+        "departure_date": "21.02.2026",
+        "delay_minutes": 120,
+        "passengers": 53
+    },
+    {
+        "flight_uuid": "3b340934-9f8b-4188-8a56-16e31ceb0354",
+        "flight_number": 2,
+        "airline": "Vantage Air",
+        "origin": "Amsterdam",
+        "destination": "Sydney",
+        "departure_date": "05.11.2026",
+        "delay_minutes": 58,
+        "passengers": 51
+    },
+    {
+        "flight_uuid": "97580768-5894-4949-baf7-28ba28fbe0cf",
+        "flight_number": 45,
+        "airline": "CloudHaven Airlines",
+        "origin": "Vienna",
+        "destination": "Melbourne",
+        "departure_date": "09.10.2026",
+        "delay_minutes": 97,
+        "passengers": 70
+    },
+    {
+        "flight_uuid": "97461f6e-6861-4be4-8919-707b7c1f7946",
+        "flight_number": 50,
+        "airline": "NorthPulse Airlines",
+        "origin": "Zurich",
+        "destination": "Auckland",
+        "departure_date": "11.04.2026",
+        "delay_minutes": 53,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "cc4c32b7-4b3f-46bf-bf6d-23bbc3ad9f55",
+        "flight_number": 25,
+        "airline": "SilverArc Airways",
+        "origin": "Amsterdam",
+        "destination": "Johannesburg",
+        "departure_date": "18.10.2026",
+        "delay_minutes": 69,
+        "passengers": 93
+    },
+    {
+        "flight_uuid": "63568eb0-11bb-408b-9b71-c8c5291be1b6",
+        "flight_number": 19,
+        "airline": "Vantage Air",
+        "origin": "Vienna",
+        "destination": "Cape Town",
+        "departure_date": "29.04.2026",
+        "delay_minutes": 99,
+        "passengers": 100
+    },
+    {
+        "flight_uuid": "217d5b41-c473-49d9-a45c-7f61bae23a7c",
+        "flight_number": 35,
+        "airline": "CloudHaven Airlines",
+        "origin": "Zurich",
+        "destination": "Bogotá",
+        "departure_date": "16.10.2026",
+        "delay_minutes": 81,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "b1147280-5e42-4454-9638-27e85cafe85c",
+        "flight_number": 46,
+        "airline": "TitanWing",
+        "origin": "Warsaw",
+        "destination": "Santiago",
+        "departure_date": "15.01.2026",
+        "delay_minutes": 93,
+        "passengers": 88
+    },
+    {
+        "flight_uuid": "7da486e0-4bdd-40be-a6c1-95e335904a2f",
+        "flight_number": 33,
+        "airline": "EmberJet",
+        "origin": "Budapest",
+        "destination": "Dubai",
+        "departure_date": "18.10.2026",
+        "delay_minutes": 24,
+        "passengers": 50
+    },
+    {
+        "flight_uuid": "7b5067c6-86b3-4f1c-8b4c-bd8f9cd89703",
+        "flight_number": 11,
+        "airline": "IronClad Air",
+        "origin": "Athens",
+        "destination": "Doha",
+        "departure_date": "12.07.2026",
+        "delay_minutes": 102,
+        "passengers": 60
+    },
+    {
+        "flight_uuid": "858cd159-b69d-4282-a93c-66bddd6f9227",
+        "flight_number": 7,
+        "airline": "LumenJet",
+        "origin": "Istanbul",
+        "destination": "Riyadh",
+        "departure_date": "26.10.2026",
+        "delay_minutes": 47,
+        "passengers": 75
+    },
+    {
+        "flight_uuid": "766e406b-588d-4076-931b-8db704ad1f7a",
+        "flight_number": 32,
+        "airline": "CrestLine Aviation",
+        "origin": "Moscow",
+        "destination": "Tokyo",
+        "departure_date": "06.02.2026",
+        "delay_minutes": 115,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "5cbaee0c-972a-489e-ae39-d79fec7f9a00",
+        "flight_number": 21,
+        "airline": "Zephyr Pacific",
+        "origin": "New York",
+        "destination": "Lima",
+        "departure_date": "08.07.2026",
+        "delay_minutes": 65,
+        "passengers": 65
+    },
+    {
+        "flight_uuid": "97a7bdb1-1a5d-49f9-8857-cc9d3974fd50",
+        "flight_number": 16,
+        "airline": "Aurora Skies",
+        "origin": "Los Angeles",
+        "destination": "Bogotá",
+        "departure_date": "01.05.2026",
+        "delay_minutes": 106,
+        "passengers": 32
+    },
+    {
+        "flight_uuid": "e673c9a3-329d-4029-93f7-61158b2d7d2e",
+        "flight_number": 41,
+        "airline": "FalconBridge Air",
+        "origin": "Chicago",
+        "destination": "Santiago",
+        "departure_date": "06.10.2026",
+        "delay_minutes": 21,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "16bed427-50db-4f49-b667-d21f69dc7db7",
+        "flight_number": 37,
+        "airline": "Aurora Skies",
+        "origin": "Miami",
+        "destination": "Dubai",
+        "departure_date": "16.07.2026",
+        "delay_minutes": 11,
+        "passengers": 75
+    },
+    {
+        "flight_uuid": "e7d6b0cf-3e28-4abb-80cd-923903d557b2",
+        "flight_number": 19,
+        "airline": "FalconBridge Air",
+        "origin": "Toronto",
+        "destination": "Doha",
+        "departure_date": "05.01.2026",
+        "delay_minutes": 81,
+        "passengers": 86
+    },
+    {
+        "flight_uuid": "cb370231-8a70-42e8-8719-d96bba0c39e0",
+        "flight_number": 39,
+        "airline": "NorthPulse Airlines",
+        "origin": "Vancouver",
+        "destination": "Riyadh",
+        "departure_date": "19.01.2026",
+        "delay_minutes": 71,
+        "passengers": 76
+    },
+    {
+        "flight_uuid": "7197df24-262d-4121-b99b-72ea5abca7ef",
+        "flight_number": 11,
+        "airline": "SilverArc Airways",
+        "origin": "Mexico City",
+        "destination": "Tel Aviv",
+        "departure_date": "01.04.2026",
+        "delay_minutes": 83,
+        "passengers": 69
+    },
+    {
+        "flight_uuid": "39341c39-b6fa-491a-9812-8466010ceec4",
+        "flight_number": 43,
+        "airline": "SkyForge Airlines",
+        "origin": "São Paulo",
+        "destination": "Mumbai",
+        "departure_date": "16.05.2026",
+        "delay_minutes": 37,
+        "passengers": 40
+    },
+    {
+        "flight_uuid": "fa209b2a-b98a-4a20-8fdd-5a498f3fc046",
+        "flight_number": 47,
+        "airline": "NovaWing",
+        "origin": "Helsinki",
+        "destination": "Delhi",
+        "departure_date": "18.11.2026",
+        "delay_minutes": 105,
+        "passengers": 86
+    },
+    {
+        "flight_uuid": "aee670cb-3af9-472b-8a0c-f0a07843cfb9",
+        "flight_number": 30,
+        "airline": "BlueOrbit Airways",
+        "origin": "Toronto",
+        "destination": "Cape Town",
+        "departure_date": "14.05.2026",
+        "delay_minutes": 11,
+        "passengers": 61
+    },
+    {
+        "flight_uuid": "c0ad0783-b293-4e49-8526-b1d753afe574",
+        "flight_number": 23,
+        "airline": "IronClad Air",
+        "origin": "Vancouver",
+        "destination": "Cairo",
+        "departure_date": "13.07.2026",
+        "delay_minutes": 9,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "05056530-338d-48d9-96d7-c0c9b829aeb7",
+        "flight_number": 20,
+        "airline": "TitanWing",
+        "origin": "Mexico City",
+        "destination": "Nairobi",
+        "departure_date": "15.01.2026",
+        "delay_minutes": 86,
+        "passengers": 58
+    },
+    {
+        "flight_uuid": "8b938d64-ce3f-409a-8f7a-d379064e78b4",
+        "flight_number": 15,
+        "airline": "IronClad Air",
+        "origin": "São Paulo",
+        "destination": "Casablanca",
+        "departure_date": "22.11.2026",
+        "delay_minutes": 71,
+        "passengers": 83
+    },
+    {
+        "flight_uuid": "d749599a-36a6-414e-bb95-5a3db5742ede",
+        "flight_number": 12,
+        "airline": "LumenJet",
+        "origin": "Rio de Janeiro",
+        "destination": "Lagos",
+        "departure_date": "03.05.2026",
+        "delay_minutes": 48,
+        "passengers": 90
+    },
+    {
+        "flight_uuid": "728fd958-e89d-4846-992f-d081660ad8d7",
+        "flight_number": 27,
+        "airline": "CrestLine Aviation",
+        "origin": "Buenos Aires",
+        "destination": "Addis Ababa",
+        "departure_date": "28.01.2026",
+        "delay_minutes": 7,
+        "passengers": 52
+    },
+    {
+        "flight_uuid": "c543858f-28e3-4e9a-b0a6-f5188a9d291a",
+        "flight_number": 20,
+        "airline": "Zephyr Pacific",
+        "origin": "Moscow",
+        "destination": "Casablanca",
+        "departure_date": "17.08.2026",
+        "delay_minutes": 62,
+        "passengers": 106
+    },
+    {
+        "flight_uuid": "666b8369-c167-4588-94f5-074f870fc995",
+        "flight_number": 4,
+        "airline": "Aurora Skies",
+        "origin": "New York",
+        "destination": "Lagos",
+        "departure_date": "08.03.2026",
+        "delay_minutes": 85,
+        "passengers": 67
+    },
+    {
+        "flight_uuid": "0b1c2518-5645-4a28-af53-fa8ad0ba9838",
+        "flight_number": 43,
+        "airline": "FalconBridge Air",
+        "origin": "Los Angeles",
+        "destination": "Addis Ababa",
+        "departure_date": "23.11.2026",
+        "delay_minutes": 89,
+        "passengers": 83
+    },
+    {
+        "flight_uuid": "dd6afcb6-fdd1-4bf8-a736-2e4681237297",
+        "flight_number": 49,
+        "airline": "NorthPulse Airlines",
+        "origin": "Chicago",
+        "destination": "Manila",
+        "departure_date": "28.09.2026",
+        "delay_minutes": 76,
+        "passengers": 52
+    },
+    {
+        "flight_uuid": "c9b229a4-e147-4dbf-8369-422df01bcd6d",
+        "flight_number": 45,
+        "airline": "HarborLine Air",
+        "origin": "Miami",
+        "destination": "Hong Kong",
+        "departure_date": "27.08.2026",
+        "delay_minutes": 8,
+        "passengers": 92
+    },
+    {
+        "flight_uuid": "da26545e-685b-4440-87a8-73069deb5f74",
+        "flight_number": 29,
+        "airline": "Meridian Flight Co.",
+        "origin": "Toronto",
+        "destination": "Seoul",
+        "departure_date": "29.10.2026",
+        "delay_minutes": 25,
+        "passengers": 61
+    },
+    {
+        "flight_uuid": "a6380d36-0a14-4de3-b044-b009511f8620",
+        "flight_number": 26,
+        "airline": "ApexSky Airlines",
+        "origin": "Vancouver",
+        "destination": "Tokyo",
+        "departure_date": "13.08.2026",
+        "delay_minutes": 33,
+        "passengers": 98
+    },
+    {
+        "flight_uuid": "58ce36dd-f424-4636-9277-f812b4d8da9b",
+        "flight_number": 13,
+        "airline": "Aurora Skies",
+        "origin": "Mexico City",
+        "destination": "Osaka",
+        "departure_date": "11.10.2026",
+        "delay_minutes": 119,
+        "passengers": 52
+    },
+    {
+        "flight_uuid": "84917aa2-7af2-49af-a10c-e8fd0c43f948",
+        "flight_number": 6,
+        "airline": "FalconBridge Air",
+        "origin": "Moscow",
+        "destination": "Beijing",
+        "departure_date": "22.02.2026",
+        "delay_minutes": 8,
+        "passengers": 118
+    },
+    {
+        "flight_uuid": "9e5c1e42-7706-4b72-9bf2-850b4ab8503f",
+        "flight_number": 21,
+        "airline": "NorthPulse Airlines",
+        "origin": "New York",
+        "destination": "Shanghai",
+        "departure_date": "21.01.2026",
+        "delay_minutes": 41,
+        "passengers": 73
+    },
+    {
+        "flight_uuid": "d036dc70-2c3d-4caa-8d80-c75a49ce6e9c",
+        "flight_number": 23,
+        "airline": "SilverArc Airways",
+        "origin": "Los Angeles",
+        "destination": "Cape Town",
+        "departure_date": "22.01.2026",
+        "delay_minutes": 106,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "5761d560-9e60-4070-a75b-f677aac66a51",
+        "flight_number": 2,
+        "airline": "Vantage Air",
+        "origin": "Rome",
+        "destination": "Cairo",
+        "departure_date": "18.09.2026",
+        "delay_minutes": 35,
+        "passengers": 80
+    },
+    {
+        "flight_uuid": "2e4a8699-2836-4c4a-967e-52b2f006034c",
+        "flight_number": 39,
+        "airline": "CloudHaven Airlines",
+        "origin": "Amsterdam",
+        "destination": "Nairobi",
+        "departure_date": "03.06.2026",
+        "delay_minutes": 83,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "28d925f0-b8d7-40c8-a21a-95a18414eff5",
+        "flight_number": 14,
+        "airline": "TitanWing",
+        "origin": "Vienna",
+        "destination": "Casablanca",
+        "departure_date": "15.03.2026",
+        "delay_minutes": 40,
+        "passengers": 70
+    },
+    {
+        "flight_uuid": "873a9074-5e4f-412c-9310-3f00b2d9777a",
+        "flight_number": 6,
+        "airline": "EmberJet",
+        "origin": "Zurich",
+        "destination": "Lagos",
+        "departure_date": "24.11.2026",
+        "delay_minutes": 50,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "52567923-a317-4ef6-b797-607f4a20fd82",
+        "flight_number": 45,
+        "airline": "Zephyr Pacific",
+        "origin": "Stockholm",
+        "destination": "Addis Ababa",
+        "departure_date": "27.05.2026",
+        "delay_minutes": 24,
+        "passengers": 33
+    },
+    {
+        "flight_uuid": "8e2c09ab-ce4d-48a9-a229-aef5716c1bf7",
+        "flight_number": 29,
+        "airline": "Aurora Skies",
+        "origin": "Oslo",
+        "destination": "Manila",
+        "departure_date": "18.06.2026",
+        "delay_minutes": 7,
+        "passengers": 41
+    },
+    {
+        "flight_uuid": "c9c70991-b5c9-4903-b24a-e5730f20bae2",
+        "flight_number": 34,
+        "airline": "FalconBridge Air",
+        "origin": "Copenhagen",
+        "destination": "Hong Kong",
+        "departure_date": "07.11.2026",
+        "delay_minutes": 34,
+        "passengers": 72
+    },
+    {
+        "flight_uuid": "f7ec79e2-6743-4aa1-9e7a-a2399c6d7fce",
+        "flight_number": 28,
+        "airline": "NorthPulse Airlines",
+        "origin": "Helsinki",
+        "destination": "Seoul",
+        "departure_date": "14.09.2026",
+        "delay_minutes": 3,
+        "passengers": 35
+    },
+    {
+        "flight_uuid": "05efcb5e-6ed1-4097-94ee-07c0f370e9b8",
+        "flight_number": 9,
+        "airline": "HarborLine Air",
+        "origin": "Dublin",
+        "destination": "Tokyo",
+        "departure_date": "14.10.2026",
+        "delay_minutes": 7,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "326ac66f-0f8d-4276-8c5e-a81e68f89ff8",
+        "flight_number": 36,
+        "airline": "Meridian Flight Co.",
+        "origin": "Lisbon",
+        "destination": "Osaka",
+        "departure_date": "28.08.2026",
+        "delay_minutes": 3,
+        "passengers": 98
+    },
+    {
+        "flight_uuid": "2d63f611-296c-411e-a02d-5f635563eb60",
+        "flight_number": 24,
+        "airline": "ApexSky Airlines",
+        "origin": "Prague",
+        "destination": "Beijing",
+        "departure_date": "29.04.2026",
+        "delay_minutes": 90,
+        "passengers": 109
+    },
+    {
+        "flight_uuid": "2bfa6f47-bd7d-4840-9df2-a462dbe6404d",
+        "flight_number": 10,
+        "airline": "LumenJet",
+        "origin": "Prague",
+        "destination": "Shanghai",
+        "departure_date": "29.06.2026",
+        "delay_minutes": 7,
+        "passengers": 76
+    },
+    {
+        "flight_uuid": "488146e7-324b-4d89-aac5-a381307f7c06",
+        "flight_number": 33,
+        "airline": "CrestLine Aviation",
+        "origin": "Warsaw",
+        "destination": "Beijing",
+        "departure_date": "02.11.2026",
+        "delay_minutes": 118,
+        "passengers": 117
+    },
+    {
+        "flight_uuid": "aa6caee5-db64-48d3-b9a5-1794c3d2e609",
+        "flight_number": 22,
+        "airline": "Zephyr Pacific",
+        "origin": "Budapest",
+        "destination": "Shanghai",
+        "departure_date": "11.07.2026",
+        "delay_minutes": 80,
+        "passengers": 47
+    },
+    {
+        "flight_uuid": "6d6448d7-e00d-4d88-a028-9bef61f7e0c0",
+        "flight_number": 26,
+        "airline": "Aurora Skies",
+        "origin": "Athens",
+        "destination": "Sydney",
+        "departure_date": "23.10.2026",
+        "delay_minutes": 110,
+        "passengers": 37
+    },
+    {
+        "flight_uuid": "cb8b5736-769b-42bb-81d8-dadd4b0c3d0a",
+        "flight_number": 5,
+        "airline": "FalconBridge Air",
+        "origin": "Istanbul",
+        "destination": "Melbourne",
+        "departure_date": "03.03.2026",
+        "delay_minutes": 26,
+        "passengers": 97
+    },
+    {
+        "flight_uuid": "72ab90b5-1451-4120-bb48-5cce41ec0b3a",
+        "flight_number": 12,
+        "airline": "Aurora Skies",
+        "origin": "Moscow",
+        "destination": "Tel Aviv",
+        "departure_date": "22.06.2026",
+        "delay_minutes": 46,
+        "passengers": 82
+    },
+    {
+        "flight_uuid": "6b2df0c7-4c21-47c4-9807-16f78d71ba1d",
+        "flight_number": 50,
+        "airline": "FalconBridge Air",
+        "origin": "New York",
+        "destination": "Mumbai",
+        "departure_date": "23.01.2026",
+        "delay_minutes": 61,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "cbeaf7e0-814f-48a8-8776-0633ab9b4ae2",
+        "flight_number": 18,
+        "airline": "NorthPulse Airlines",
+        "origin": "Los Angeles",
+        "destination": "Delhi",
+        "departure_date": "14.01.2026",
+        "delay_minutes": 27,
+        "passengers": 73
+    },
+    {
+        "flight_uuid": "c84f8b6d-01d2-49ec-bdaf-3014264b4b58",
+        "flight_number": 36,
+        "airline": "SilverArc Airways",
+        "origin": "Chicago",
+        "destination": "Bangkok",
+        "departure_date": "09.01.2026",
+        "delay_minutes": 48,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "3f1572a2-3f26-431b-a257-13d776d73fc3",
+        "flight_number": 50,
+        "airline": "SkyForge Airlines",
+        "origin": "Miami",
+        "destination": "Singapore",
+        "departure_date": "27.04.2026",
+        "delay_minutes": 86,
+        "passengers": 112
+    },
+    {
+        "flight_uuid": "dce49545-3959-4a32-a224-8f937740089d",
+        "flight_number": 35,
+        "airline": "CloudHaven Airlines",
+        "origin": "Toronto",
+        "destination": "Kuala Lumpur",
+        "departure_date": "26.09.2026",
+        "delay_minutes": 38,
+        "passengers": 50
+    },
+    {
+        "flight_uuid": "473902fa-0d13-47d9-a843-f9d64eb206e7",
+        "flight_number": 5,
+        "airline": "TitanWing",
+        "origin": "Vancouver",
+        "destination": "Jakarta",
+        "departure_date": "11.07.2026",
+        "delay_minutes": 97,
+        "passengers": 91
+    },
+    {
+        "flight_uuid": "10c6a1b3-fa09-47bc-b48f-9e0bbee94565",
+        "flight_number": 35,
+        "airline": "EmberJet",
+        "origin": "Mexico City",
+        "destination": "Manila",
+        "departure_date": "22.02.2026",
+        "delay_minutes": 68,
+        "passengers": 74
+    },
+    {
+        "flight_uuid": "e22d9fe3-ed87-478b-a02f-89af44f94a39",
+        "flight_number": 42,
+        "airline": "IronClad Air",
+        "origin": "São Paulo",
+        "destination": "Hong Kong",
+        "departure_date": "18.01.2026",
+        "delay_minutes": 15,
+        "passengers": 112
+    },
+    {
+        "flight_uuid": "cd21c50b-30ee-40e4-9a9f-82e4357dada4",
+        "flight_number": 1,
+        "airline": "LumenJet",
+        "origin": "Zurich",
+        "destination": "Seoul",
+        "departure_date": "16.08.2026",
+        "delay_minutes": 45,
+        "passengers": 49
+    },
+    {
+        "flight_uuid": "0bfa6309-cb8e-42be-9347-06681dbc01d0",
+        "flight_number": 24,
+        "airline": "CrestLine Aviation",
+        "origin": "Stockholm",
+        "destination": "Tokyo",
+        "departure_date": "29.11.2026",
+        "delay_minutes": 20,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "bcc8b785-749d-4cd6-97d0-dd9f4ac15b8c",
+        "flight_number": 27,
+        "airline": "Zephyr Pacific",
+        "origin": "Oslo",
+        "destination": "Osaka",
+        "departure_date": "29.01.2026",
+        "delay_minutes": 65,
+        "passengers": 97
+    },
+    {
+        "flight_uuid": "68519bf8-d084-4b86-a9d1-ed942b8a6749",
+        "flight_number": 31,
+        "airline": "Aurora Skies",
+        "origin": "Copenhagen",
+        "destination": "Beijing",
+        "departure_date": "26.10.2026",
+        "delay_minutes": 102,
+        "passengers": 95
+    },
+    {
+        "flight_uuid": "09a123d2-15e6-4a21-a628-567fd186c014",
+        "flight_number": 20,
+        "airline": "FalconBridge Air",
+        "origin": "Helsinki",
+        "destination": "Shanghai",
+        "departure_date": "22.01.2026",
+        "delay_minutes": 69,
+        "passengers": 75
+    },
+    {
+        "flight_uuid": "1a516141-122d-42bb-98ed-11d85f573d0e",
+        "flight_number": 23,
+        "airline": "Aurora Skies",
+        "origin": "Dublin",
+        "destination": "Sydney",
+        "departure_date": "16.11.2026",
+        "delay_minutes": 49,
+        "passengers": 100
+    },
+    {
+        "flight_uuid": "408e1b03-035d-4f69-b549-7a0949dfe04d",
+        "flight_number": 34,
+        "airline": "FalconBridge Air",
+        "origin": "Lisbon",
+        "destination": "Cape Town",
+        "departure_date": "08.06.2026",
+        "delay_minutes": 60,
+        "passengers": 118
+    },
+    {
+        "flight_uuid": "aca2d671-a045-4899-9285-afb1656b5073",
+        "flight_number": 2,
+        "airline": "NorthPulse Airlines",
+        "origin": "Prague",
+        "destination": "Cairo",
+        "departure_date": "26.06.2026",
+        "delay_minutes": 48,
+        "passengers": 112
+    },
+    {
+        "flight_uuid": "f59f3bef-4641-48eb-9a5f-5ac4088ffa1c",
+        "flight_number": 46,
+        "airline": "SilverArc Airways",
+        "origin": "Warsaw",
+        "destination": "Nairobi",
+        "departure_date": "05.09.2026",
+        "delay_minutes": 64,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "f38d3260-6e00-48a6-87b6-63534c051557",
+        "flight_number": 12,
+        "airline": "SkyForge Airlines",
+        "origin": "Budapest",
+        "destination": "Casablanca",
+        "departure_date": "22.02.2026",
+        "delay_minutes": 21,
+        "passengers": 36
+    },
+    {
+        "flight_uuid": "13e70d25-c885-49df-9680-8f09a68f9d6a",
+        "flight_number": 47,
+        "airline": "NovaWing",
+        "origin": "Athens",
+        "destination": "Lagos",
+        "departure_date": "30.10.2026",
+        "delay_minutes": 7,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "37ac5b22-6f22-407a-a8cf-cfb2873f72c3",
+        "flight_number": 43,
+        "airline": "BlueOrbit Airways",
+        "origin": "Chicago",
+        "destination": "Addis Ababa",
+        "departure_date": "10.10.2026",
+        "delay_minutes": 30,
+        "passengers": 84
+    },
+    {
+        "flight_uuid": "60c4ebd4-aea4-4630-8979-38444405b467",
+        "flight_number": 20,
+        "airline": "IronClad Air",
+        "origin": "Miami",
+        "destination": "Beijing",
+        "departure_date": "23.01.2026",
+        "delay_minutes": 50,
+        "passengers": 90
+    },
+    {
+        "flight_uuid": "e8e53888-9863-4bd6-a2f0-5a8f13b8976e",
+        "flight_number": 6,
+        "airline": "TitanWing",
+        "origin": "Toronto",
+        "destination": "Shanghai",
+        "departure_date": "15.09.2026",
+        "delay_minutes": 82,
+        "passengers": 57
+    },
+    {
+        "flight_uuid": "2e89b135-0f2c-473c-8747-2fef1024fe15",
+        "flight_number": 26,
+        "airline": "IronClad Air",
+        "origin": "Vancouver",
+        "destination": "Sydney",
+        "departure_date": "21.10.2026",
+        "delay_minutes": 27,
+        "passengers": 75
+    },
+    {
+        "flight_uuid": "d668a2c8-25f7-43e9-9de0-28f75dd50d98",
+        "flight_number": 45,
+        "airline": "LumenJet",
+        "origin": "Mexico City",
+        "destination": "Melbourne",
+        "departure_date": "20.01.2026",
+        "delay_minutes": 51,
+        "passengers": 51
+    },
+    {
+        "flight_uuid": "53ae9317-5f85-4f20-8916-fa1a5f0ee5d5",
+        "flight_number": 31,
+        "airline": "CrestLine Aviation",
+        "origin": "São Paulo",
+        "destination": "Auckland",
+        "departure_date": "27.10.2026",
+        "delay_minutes": 76,
+        "passengers": 83
+    },
+    {
+        "flight_uuid": "a3ab2ac2-4d63-40b3-8b4f-d60f836759b3",
+        "flight_number": 44,
+        "airline": "Zephyr Pacific",
+        "origin": "Rio de Janeiro",
+        "destination": "Johannesburg",
+        "departure_date": "20.09.2026",
+        "delay_minutes": 57,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "f3dd74ee-4ee0-4a07-91f3-640360740d71",
+        "flight_number": 13,
+        "airline": "Aurora Skies",
+        "origin": "Buenos Aires",
+        "destination": "Cape Town",
+        "departure_date": "12.03.2026",
+        "delay_minutes": 6,
+        "passengers": 46
+    },
+    {
+        "flight_uuid": "840f3457-4892-4729-9c64-7e880b20e2cf",
+        "flight_number": 15,
+        "airline": "FalconBridge Air",
+        "origin": "Rome",
+        "destination": "Cairo",
+        "departure_date": "13.05.2026",
+        "delay_minutes": 16,
+        "passengers": 68
+    },
+    {
+        "flight_uuid": "ae392fcf-7225-45a0-a2f1-55299bd95857",
+        "flight_number": 1,
+        "airline": "NorthPulse Airlines",
+        "origin": "Amsterdam",
+        "destination": "Sydney",
+        "departure_date": "01.08.2026",
+        "delay_minutes": 90,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "a7143e1d-bbfd-4b7b-93ec-0e4d60df8153",
+        "flight_number": 8,
+        "airline": "HarborLine Air",
+        "origin": "Vienna",
+        "destination": "Melbourne",
+        "departure_date": "01.11.2026",
+        "delay_minutes": 86,
+        "passengers": 88
+    },
+    {
+        "flight_uuid": "c8d4a902-c53e-4ed5-af20-8fcfd9944e59",
+        "flight_number": 43,
+        "airline": "Meridian Flight Co.",
+        "origin": "Zurich",
+        "destination": "Auckland",
+        "departure_date": "12.01.2026",
+        "delay_minutes": 44,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "8ea0f7b3-c535-45dc-b9ff-3e6de2786eca",
+        "flight_number": 36,
+        "airline": "TitanWing",
+        "origin": "Stockholm",
+        "destination": "Johannesburg",
+        "departure_date": "24.05.2026",
+        "delay_minutes": 27,
+        "passengers": 52
+    },
+    {
+        "flight_uuid": "801a3364-0248-4900-b96d-f3ee604985be",
+        "flight_number": 22,
+        "airline": "EmberJet",
+        "origin": "Oslo",
+        "destination": "Cape Town",
+        "departure_date": "07.07.2026",
+        "delay_minutes": 59,
+        "passengers": 59
+    },
+    {
+        "flight_uuid": "df6f0a1c-62cc-42ce-8e9b-3dbaa4d95a37",
+        "flight_number": 3,
+        "airline": "Zephyr Pacific",
+        "origin": "Copenhagen",
+        "destination": "Cairo",
+        "departure_date": "06.10.2026",
+        "delay_minutes": 75,
+        "passengers": 38
+    },
+    {
+        "flight_uuid": "b9a7a6b2-8113-47d0-bd8b-a31281a4f948",
+        "flight_number": 8,
+        "airline": "Aurora Skies",
+        "origin": "Helsinki",
+        "destination": "Nairobi",
+        "departure_date": "03.04.2026",
+        "delay_minutes": 31,
+        "passengers": 111
+    },
+    {
+        "flight_uuid": "9d24911f-4ef2-479c-b5bd-03a992571204",
+        "flight_number": 41,
+        "airline": "FalconBridge Air",
+        "origin": "Dublin",
+        "destination": "Casablanca",
+        "departure_date": "10.11.2026",
+        "delay_minutes": 87,
+        "passengers": 59
+    },
+    {
+        "flight_uuid": "d1730831-e5ed-4be1-86c8-7e6f54f393aa",
+        "flight_number": 5,
+        "airline": "NorthPulse Airlines",
+        "origin": "Lisbon",
+        "destination": "Lagos",
+        "departure_date": "20.03.2026",
+        "delay_minutes": 31,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "de45895f-962e-4ad1-987f-07de8e9cdacc",
+        "flight_number": 24,
+        "airline": "HarborLine Air",
+        "origin": "Prague",
+        "destination": "Riyadh",
+        "departure_date": "17.05.2026",
+        "delay_minutes": 72,
+        "passengers": 73
+    },
+    {
+        "flight_uuid": "8c483d7f-e303-44f9-9be4-116e918345c7",
+        "flight_number": 7,
+        "airline": "Meridian Flight Co.",
+        "origin": "Oslo",
+        "destination": "Cairo",
+        "departure_date": "07.02.2026",
+        "delay_minutes": 69,
+        "passengers": 89
+    },
+    {
+        "flight_uuid": "c384dad4-d839-4268-9e5c-0a7bf322eb92",
+        "flight_number": 17,
+        "airline": "ApexSky Airlines",
+        "origin": "Copenhagen",
+        "destination": "Nairobi",
+        "departure_date": "03.10.2026",
+        "delay_minutes": 55,
+        "passengers": 83
+    },
+    {
+        "flight_uuid": "931d906d-239a-4106-9b63-bbfacb0b4d03",
+        "flight_number": 4,
+        "airline": "Aurora Skies",
+        "origin": "Helsinki",
+        "destination": "Casablanca",
+        "departure_date": "29.03.2026",
+        "delay_minutes": 106,
+        "passengers": 109
+    },
+    {
+        "flight_uuid": "7f17b1d6-a8eb-4627-82ab-5fe63119d9d2",
+        "flight_number": 1,
+        "airline": "FalconBridge Air",
+        "origin": "Dublin",
+        "destination": "Lagos",
+        "departure_date": "20.10.2026",
+        "delay_minutes": 23,
+        "passengers": 87
+    },
+    {
+        "flight_uuid": "c8afe372-27de-44ed-aeae-ff5aa375c032",
+        "flight_number": 36,
+        "airline": "HarborLine Air",
+        "origin": "Lisbon",
+        "destination": "Addis Ababa",
+        "departure_date": "26.07.2026",
+        "delay_minutes": 47,
+        "passengers": 45
+    },
+    {
+        "flight_uuid": "3cb431fd-993c-4248-859c-4044b234619a",
+        "flight_number": 46,
+        "airline": "Meridian Flight Co.",
+        "origin": "Prague",
+        "destination": "Sydney",
+        "departure_date": "21.06.2026",
+        "delay_minutes": 48,
+        "passengers": 49
+    },
+    {
+        "flight_uuid": "5b6540d2-5210-4529-81a9-375270c834bc",
+        "flight_number": 20,
+        "airline": "ApexSky Airlines",
+        "origin": "Warsaw",
+        "destination": "Melbourne",
+        "departure_date": "15.02.2026",
+        "delay_minutes": 34,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "f1de969d-e4a7-48c2-9e27-2f3389a620bb",
+        "flight_number": 17,
+        "airline": "Aurora Skies",
+        "origin": "Budapest",
+        "destination": "Auckland",
+        "departure_date": "17.08.2026",
+        "delay_minutes": 120,
+        "passengers": 98
+    },
+    {
+        "flight_uuid": "f0a7574c-2e90-4904-962e-a11e64f9315d",
+        "flight_number": 35,
+        "airline": "FalconBridge Air",
+        "origin": "Budapest",
+        "destination": "Johannesburg",
+        "departure_date": "15.08.2026",
+        "delay_minutes": 5,
+        "passengers": 65
+    },
+    {
+        "flight_uuid": "b83aed94-c88f-4120-bc56-869ddab95348",
+        "flight_number": 1,
+        "airline": "NorthPulse Airlines",
+        "origin": "Athens",
+        "destination": "Cape Town",
+        "departure_date": "03.05.2026",
+        "delay_minutes": 88,
+        "passengers": 87
+    },
+    {
+        "flight_uuid": "ad9e6c8e-1508-4e4d-aed0-f34b930f4fb4",
+        "flight_number": 12,
+        "airline": "SilverArc Airways",
+        "origin": "Istanbul",
+        "destination": "Bogotá",
+        "departure_date": "02.08.2026",
+        "delay_minutes": 15,
+        "passengers": 68
+    },
+    {
+        "flight_uuid": "828aae37-ccac-47db-8e69-e76e4bc6d90d",
+        "flight_number": 50,
+        "airline": "Vantage Air",
+        "origin": "Moscow",
+        "destination": "Riyadh",
+        "departure_date": "09.06.2026",
+        "delay_minutes": 109,
+        "passengers": 89
+    },
+    {
+        "flight_uuid": "dbd4a238-357c-4158-8cc6-0060dc66dbe7",
+        "flight_number": 43,
+        "airline": "CloudHaven Airlines",
+        "origin": "New York",
+        "destination": "Tel Aviv",
+        "departure_date": "21.01.2026",
+        "delay_minutes": 45,
+        "passengers": 109
+    },
+    {
+        "flight_uuid": "fbc73fc8-80f0-4876-a7fd-f666605b6e46",
+        "flight_number": 9,
+        "airline": "NorthPulse Airlines",
+        "origin": "Los Angeles",
+        "destination": "Mumbai",
+        "departure_date": "23.02.2026",
+        "delay_minutes": 34,
+        "passengers": 33
+    },
+    {
+        "flight_uuid": "3e3b34e2-9df9-4043-8a24-24a0c67f6b49",
+        "flight_number": 30,
+        "airline": "SilverArc Airways",
+        "origin": "Chicago",
+        "destination": "Delhi",
+        "departure_date": "10.07.2026",
+        "delay_minutes": 81,
+        "passengers": 86
+    },
+    {
+        "flight_uuid": "bd9e5255-1b53-4da8-9536-dc0e353e2e40",
+        "flight_number": 29,
+        "airline": "Vantage Air",
+        "origin": "Miami",
+        "destination": "Bangkok",
+        "departure_date": "01.04.2026",
+        "delay_minutes": 54,
+        "passengers": 73
+    },
+    {
+        "flight_uuid": "211b4063-4c36-44c5-a1d8-e8f48af971cb",
+        "flight_number": 47,
+        "airline": "CloudHaven Airlines",
+        "origin": "Rome",
+        "destination": "Singapore",
+        "departure_date": "06.09.2026",
+        "delay_minutes": 65,
+        "passengers": 57
+    },
+    {
+        "flight_uuid": "1bdec616-7be6-4a82-8e18-29b3c3d3d189",
+        "flight_number": 48,
+        "airline": "TitanWing",
+        "origin": "Amsterdam",
+        "destination": "Kuala Lumpur",
+        "departure_date": "25.04.2026",
+        "delay_minutes": 98,
+        "passengers": 35
+    },
+    {
+        "flight_uuid": "1478db90-9de6-4a38-b327-d41c606423b7",
+        "flight_number": 46,
+        "airline": "EmberJet",
+        "origin": "Vienna",
+        "destination": "Jakarta",
+        "departure_date": "18.04.2026",
+        "delay_minutes": 94,
+        "passengers": 33
+    },
+    {
+        "flight_uuid": "bb3297ff-61cf-4c09-89dd-09ddd30d071d",
+        "flight_number": 2,
+        "airline": "IronClad Air",
+        "origin": "Zurich",
+        "destination": "Manila",
+        "departure_date": "22.02.2026",
+        "delay_minutes": 3,
+        "passengers": 34
+    },
+    {
+        "flight_uuid": "10cdce0c-65eb-4c22-9c47-7e097cad8eba",
+        "flight_number": 49,
+        "airline": "LumenJet",
+        "origin": "Stockholm",
+        "destination": "Hong Kong",
+        "departure_date": "20.07.2026",
+        "delay_minutes": 63,
+        "passengers": 74
+    },
+    {
+        "flight_uuid": "1b8aaac4-2fd1-441f-a09f-b02b43f6f5b2",
+        "flight_number": 44,
+        "airline": "CrestLine Aviation",
+        "origin": "Oslo",
+        "destination": "Seoul",
+        "departure_date": "10.09.2026",
+        "delay_minutes": 46,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "e911ba8b-43b2-46a7-bfc6-1ae2f567d379",
+        "flight_number": 36,
+        "airline": "Zephyr Pacific",
+        "origin": "Copenhagen",
+        "destination": "Tokyo",
+        "departure_date": "15.06.2026",
+        "delay_minutes": 8,
+        "passengers": 83
+    },
+    {
+        "flight_uuid": "34e9a2bc-fba2-453a-b933-37b8bb079cae",
+        "flight_number": 3,
+        "airline": "Aurora Skies",
+        "origin": "Helsinki",
+        "destination": "Osaka",
+        "departure_date": "28.04.2026",
+        "delay_minutes": 114,
+        "passengers": 55
+    },
+    {
+        "flight_uuid": "7d6a49d5-7f66-403e-9d49-79ff1c8688d3",
+        "flight_number": 7,
+        "airline": "FalconBridge Air",
+        "origin": "Dublin",
+        "destination": "Beijing",
+        "departure_date": "08.03.2026",
+        "delay_minutes": 32,
+        "passengers": 41
+    },
+    {
+        "flight_uuid": "07e35687-6785-4c8a-ad44-6d507ceeb6f2",
+        "flight_number": 47,
+        "airline": "Aurora Skies",
+        "origin": "Lisbon",
+        "destination": "Shanghai",
+        "departure_date": "30.08.2026",
+        "delay_minutes": 81,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "c1be22da-6bd7-401b-8b34-a33e4ff34a13",
+        "flight_number": 12,
+        "airline": "FalconBridge Air",
+        "origin": "Prague",
+        "destination": "Sydney",
+        "departure_date": "28.01.2026",
+        "delay_minutes": 7,
+        "passengers": 101
+    },
+    {
+        "flight_uuid": "ed18a13a-d0a0-4795-97ae-2139b593952d",
+        "flight_number": 22,
+        "airline": "NorthPulse Airlines",
+        "origin": "Warsaw",
+        "destination": "Cairo",
+        "departure_date": "31.03.2026",
+        "delay_minutes": 74,
+        "passengers": 61
+    },
+    {
+        "flight_uuid": "5c988d0e-68c5-4471-ba5f-3ee600903007",
+        "flight_number": 15,
+        "airline": "SilverArc Airways",
+        "origin": "Budapest",
+        "destination": "Nairobi",
+        "departure_date": "23.09.2026",
+        "delay_minutes": 55,
+        "passengers": 97
+    },
+    {
+        "flight_uuid": "c67e9c28-ce4a-4854-98de-e0e1e7b51316",
+        "flight_number": 34,
+        "airline": "SkyForge Airlines",
+        "origin": "Athens",
+        "destination": "Casablanca",
+        "departure_date": "22.01.2026",
+        "delay_minutes": 8,
+        "passengers": 101
+    },
+    {
+        "flight_uuid": "7e7a9631-182c-4e51-93d8-5972f827aafb",
+        "flight_number": 45,
+        "airline": "NovaWing",
+        "origin": "Vienna",
+        "destination": "Lagos",
+        "departure_date": "31.08.2026",
+        "delay_minutes": 42,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "93b3262c-b27c-41a5-94ea-14cea11f5669",
+        "flight_number": 13,
+        "airline": "BlueOrbit Airways",
+        "origin": "Zurich",
+        "destination": "Addis Ababa",
+        "departure_date": "04.11.2026",
+        "delay_minutes": 114,
+        "passengers": 92
+    },
+    {
+        "flight_uuid": "00fe37e3-7e91-4317-828e-99efbc61be68",
+        "flight_number": 1,
+        "airline": "IronClad Air",
+        "origin": "Stockholm",
+        "destination": "Casablanca",
+        "departure_date": "04.06.2026",
+        "delay_minutes": 54,
+        "passengers": 55
+    },
+    {
+        "flight_uuid": "c337fd3e-10c5-4c27-964f-85174871ec27",
+        "flight_number": 3,
+        "airline": "TitanWing",
+        "origin": "Oslo",
+        "destination": "Lagos",
+        "departure_date": "10.07.2026",
+        "delay_minutes": 61,
+        "passengers": 39
+    },
+    {
+        "flight_uuid": "25a53c67-aff2-4af3-856e-e5552aa058b0",
+        "flight_number": 17,
+        "airline": "IronClad Air",
+        "origin": "Copenhagen",
+        "destination": "Addis Ababa",
+        "departure_date": "29.03.2026",
+        "delay_minutes": 72,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "06663fd5-8cb6-4532-99a5-36806f1029db",
+        "flight_number": 12,
+        "airline": "LumenJet",
+        "origin": "Helsinki",
+        "destination": "Manila",
+        "departure_date": "30.04.2026",
+        "delay_minutes": 68,
+        "passengers": 49
+    },
+    {
+        "flight_uuid": "5fd0faaf-74b3-48f6-a1d4-a9dce1779a71",
+        "flight_number": 1,
+        "airline": "CrestLine Aviation",
+        "origin": "Dublin",
+        "destination": "Hong Kong",
+        "departure_date": "20.01.2026",
+        "delay_minutes": 50,
+        "passengers": 68
+    },
+    {
+        "flight_uuid": "532ccbe1-4109-44ad-bbc4-64d769e20ef3",
+        "flight_number": 15,
+        "airline": "Zephyr Pacific",
+        "origin": "Lisbon",
+        "destination": "Seoul",
+        "departure_date": "06.05.2026",
+        "delay_minutes": 69,
+        "passengers": 72
+    },
+    {
+        "flight_uuid": "593f0f7e-3f63-4e58-815e-5484e7a6c4a9",
+        "flight_number": 13,
+        "airline": "FalconBridge Air",
+        "origin": "Prague",
+        "destination": "Tokyo",
+        "departure_date": "09.09.2026",
+        "delay_minutes": 18,
+        "passengers": 70
+    },
+    {
+        "flight_uuid": "079b706f-0e25-4cd1-9716-657bec9a9272",
+        "flight_number": 15,
+        "airline": "NorthPulse Airlines",
+        "origin": "Warsaw",
+        "destination": "Osaka",
+        "departure_date": "08.05.2026",
+        "delay_minutes": 35,
+        "passengers": 59
+    },
+    {
+        "flight_uuid": "20e64e84-6c62-4ac5-b0fa-8af9a3a90744",
+        "flight_number": 32,
+        "airline": "SilverArc Airways",
+        "origin": "Budapest",
+        "destination": "Beijing",
+        "departure_date": "11.06.2026",
+        "delay_minutes": 63,
+        "passengers": 113
+    },
+    {
+        "flight_uuid": "144fa9cc-ac70-4be8-855c-d11e53ac719a",
+        "flight_number": 23,
+        "airline": "Vantage Air",
+        "origin": "Athens",
+        "destination": "Shanghai",
+        "departure_date": "23.07.2026",
+        "delay_minutes": 91,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "7200f68c-bc82-45aa-b4cc-7eb42da8e517",
+        "flight_number": 36,
+        "airline": "CloudHaven Airlines",
+        "origin": "Istanbul",
+        "destination": "Dubai",
+        "departure_date": "27.04.2026",
+        "delay_minutes": 29,
+        "passengers": 110
+    },
+    {
+        "flight_uuid": "7b2078ab-3d67-44ab-a50b-e82cfe7e5704",
+        "flight_number": 18,
+        "airline": "NorthPulse Airlines",
+        "origin": "Moscow",
+        "destination": "Doha",
+        "departure_date": "24.04.2026",
+        "delay_minutes": 103,
+        "passengers": 85
+    },
+    {
+        "flight_uuid": "bfa31687-7197-48b7-a077-1a67fddd0107",
+        "flight_number": 8,
+        "airline": "SilverArc Airways",
+        "origin": "New York",
+        "destination": "Riyadh",
+        "departure_date": "23.02.2026",
+        "delay_minutes": 58,
+        "passengers": 67
+    },
+    {
+        "flight_uuid": "8b459f78-86b3-4884-9193-3097760ec6e3",
+        "flight_number": 13,
+        "airline": "Vantage Air",
+        "origin": "Los Angeles",
+        "destination": "Tel Aviv",
+        "departure_date": "16.09.2026",
+        "delay_minutes": 26,
+        "passengers": 43
+    },
+    {
+        "flight_uuid": "364f6965-5cfa-4e05-a923-af771ce1b749",
+        "flight_number": 9,
+        "airline": "CloudHaven Airlines",
+        "origin": "Chicago",
+        "destination": "Mumbai",
+        "departure_date": "28.02.2026",
+        "delay_minutes": 22,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "8af7a9fa-19df-4a3e-8109-1424aefdf5b6",
+        "flight_number": 20,
+        "airline": "TitanWing",
+        "origin": "Miami",
+        "destination": "Delhi",
+        "departure_date": "02.11.2026",
+        "delay_minutes": 68,
+        "passengers": 52
+    },
+    {
+        "flight_uuid": "47049bf4-0446-4173-acec-2bf4029238bc",
+        "flight_number": 25,
+        "airline": "EmberJet",
+        "origin": "Toronto",
+        "destination": "Riyadh",
+        "departure_date": "16.10.2026",
+        "delay_minutes": 100,
+        "passengers": 79
+    },
+    {
+        "flight_uuid": "cba50772-3dc5-4903-91df-e8158543b81b",
+        "flight_number": 19,
+        "airline": "IronClad Air",
+        "origin": "Vancouver",
+        "destination": "Tel Aviv",
+        "departure_date": "24.05.2026",
+        "delay_minutes": 108,
+        "passengers": 120
+    },
+    {
+        "flight_uuid": "b08bcaed-6c69-474f-b7a0-b6fc0c2b77b7",
+        "flight_number": 7,
+        "airline": "LumenJet",
+        "origin": "Mexico City",
+        "destination": "Mumbai",
+        "departure_date": "27.06.2026",
+        "delay_minutes": 9,
+        "passengers": 99
+    },
+    {
+        "flight_uuid": "3cc4b249-06ee-4be0-b0e9-3cdb42e1f340",
+        "flight_number": 4,
+        "airline": "CrestLine Aviation",
+        "origin": "São Paulo",
+        "destination": "Delhi",
+        "departure_date": "04.01.2026",
+        "delay_minutes": 73,
+        "passengers": 84
+    },
+    {
+        "flight_uuid": "a39db5be-c34c-45df-a3b9-4272f3a65028",
+        "flight_number": 15,
+        "airline": "Zephyr Pacific",
+        "origin": "Rio de Janeiro",
+        "destination": "Riyadh",
+        "departure_date": "08.07.2026",
+        "delay_minutes": 48,
+        "passengers": 45
+    },
+    {
+        "flight_uuid": "d5a21583-c9df-4ae6-abd9-9a6e380d1f14",
+        "flight_number": 35,
+        "airline": "Aurora Skies",
+        "origin": "Vienna",
+        "destination": "Tel Aviv",
+        "departure_date": "10.10.2026",
+        "delay_minutes": 79,
+        "passengers": 75
+    },
+    {
+        "flight_uuid": "1cbb42c4-7ea1-407f-a020-77c09d4598b6",
+        "flight_number": 18,
+        "airline": "Meridian Flight Co.",
+        "origin": "Zurich",
+        "destination": "Mumbai",
+        "departure_date": "16.03.2026",
+        "delay_minutes": 57,
+        "passengers": 117
+    },
+    {
+        "flight_uuid": "f346b9ec-d956-4f0f-88cc-8a150d8f43dc",
+        "flight_number": 23,
+        "airline": "TitanWing",
+        "origin": "Stockholm",
+        "destination": "Delhi",
+        "departure_date": "28.01.2026",
+        "delay_minutes": 117,
+        "passengers": 74
+    },
+    {
+        "flight_uuid": "5a6e92fd-ca7b-4d51-87b8-89c362b53d4a",
+        "flight_number": 40,
+        "airline": "EmberJet",
+        "origin": "Oslo",
+        "destination": "Bangkok",
+        "departure_date": "10.11.2026",
+        "delay_minutes": 12,
+        "passengers": 66
+    },
+    {
+        "flight_uuid": "58d0a3b0-0788-423b-9b64-7561469e3db2",
+        "flight_number": 34,
+        "airline": "Zephyr Pacific",
+        "origin": "Copenhagen",
+        "destination": "Singapore",
+        "departure_date": "02.02.2026",
+        "delay_minutes": 76,
+        "passengers": 54
+    },
+    {
+        "flight_uuid": "3969c45d-8fb4-4b06-9c73-8a77b7da71ad",
+        "flight_number": 16,
+        "airline": "Aurora Skies",
+        "origin": "Helsinki",
+        "destination": "Kuala Lumpur",
+        "departure_date": "12.04.2026",
+        "delay_minutes": 61,
+        "passengers": 104
+    },
+    {
+        "flight_uuid": "cb610413-00b0-49d7-8848-0e9d797080fd",
+        "flight_number": 27,
+        "airline": "FalconBridge Air",
+        "origin": "Dublin",
+        "destination": "Jakarta",
+        "departure_date": "22.11.2026",
+        "delay_minutes": 63,
+        "passengers": 65
+    },
+    {
+        "flight_uuid": "8f5b6a25-ef4c-446f-8703-34edbf3198f6",
+        "flight_number": 18,
+        "airline": "NorthPulse Airlines",
+        "origin": "Lisbon",
+        "destination": "Manila",
+        "departure_date": "03.09.2026",
+        "delay_minutes": 86,
+        "passengers": 37
+    },
+    {
+        "flight_uuid": "ea309a9a-0f57-47f3-a6ba-23da80c1762f",
+        "flight_number": 41,
+        "airline": "HarborLine Air",
+        "origin": "Prague",
+        "destination": "Hong Kong",
+        "departure_date": "26.04.2026",
+        "delay_minutes": 69,
+        "passengers": 42
+    },
+    {
+        "flight_uuid": "c7fbfa13-3462-448c-ae54-67432c7ab255",
+        "flight_number": 31,
+        "airline": "Meridian Flight Co.",
+        "origin": "Warsaw",
+        "destination": "Seoul",
+        "departure_date": "31.01.2026",
+        "delay_minutes": 22,
+        "passengers": 49
+    },
+    {
+        "flight_uuid": "28211096-2157-4fd0-9c9f-931d6c9c9bcc",
+        "flight_number": 1,
+        "airline": "ApexSky Airlines",
+        "origin": "Budapest",
+        "destination": "Tokyo",
+        "departure_date": "14.05.2026",
+        "delay_minutes": 40,
+        "passengers": 56
+    },
+    {
+        "flight_uuid": "ce20c757-7888-4973-ab7d-80ac3d06e630",
+        "flight_number": 16,
+        "airline": "Aurora Skies",
+        "origin": "Miami",
+        "destination": "Osaka",
+        "departure_date": "04.08.2026",
+        "delay_minutes": 69,
+        "passengers": 117
+    },
+    {
+        "flight_uuid": "e41caecb-d348-44fd-af65-b8c2ae74c6da",
+        "flight_number": 18,
+        "airline": "FalconBridge Air",
+        "origin": "Rome",
+        "destination": "Beijing",
+        "departure_date": "20.05.2026",
+        "delay_minutes": 58,
+        "passengers": 109
+    },
+    {
+        "flight_uuid": "cea1249a-6a4e-41f5-8a25-a4ddb424e316",
+        "flight_number": 30,
+        "airline": "HarborLine Air",
+        "origin": "Amsterdam",
+        "destination": "Shanghai",
+        "departure_date": "18.08.2026",
+        "delay_minutes": 71,
+        "passengers": 81
+    },
+    {
+        "flight_uuid": "f2eee543-4bba-432b-b27d-380c9a4b9ec0",
+        "flight_number": 8,
+        "airline": "Meridian Flight Co.",
+        "origin": "Vienna",
+        "destination": "Sydney",
+        "departure_date": "01.10.2026",
+        "delay_minutes": 82,
+        "passengers": 91
+    },
+    {
+        "flight_uuid": "338ea19b-3c0d-4524-aaa4-c65b40ad92fb",
+        "flight_number": 27,
+        "airline": "NorthPulse Airlines",
+        "origin": "Zurich",
+        "destination": "Sydney",
+        "departure_date": "19.02.2026",
+        "delay_minutes": 119,
+        "passengers": 34
+    },
+    {
+        "flight_uuid": "7b64e500-3066-4cc1-8302-085c261db71c",
+        "flight_number": 8,
+        "airline": "SilverArc Airways",
+        "origin": "Stockholm",
+        "destination": "Beijing",
+        "departure_date": "29.04.2026",
+        "delay_minutes": 88,
+        "passengers": 118
+    },
+    {
+        "flight_uuid": "d56e3ce0-3da9-4ae3-9442-c26165d6e37f",
+        "flight_number": 44,
+        "airline": "SkyForge Airlines",
+        "origin": "Oslo",
+        "destination": "Shanghai",
+        "departure_date": "14.04.2026",
+        "delay_minutes": 39,
+        "passengers": 63
+    },
+    {
+        "flight_uuid": "8c358fdd-ab85-4bed-a879-3bbb9aa039c5",
+        "flight_number": 3,
+        "airline": "CloudHaven Airlines",
+        "origin": "Copenhagen",
+        "destination": "Sydney",
+        "departure_date": "01.05.2026",
+        "delay_minutes": 104,
+        "passengers": 55
+    },
+    {
+        "flight_uuid": "e802d934-bf88-4a75-b827-f1dbe220860c",
+        "flight_number": 13,
+        "airline": "TitanWing",
+        "origin": "Helsinki",
+        "destination": "Melbourne",
+        "departure_date": "26.01.2026",
+        "delay_minutes": 28,
+        "passengers": 48
+    },
+    {
+        "flight_uuid": "beec52af-2ac0-46f1-b8d0-be1cd13adc81",
+        "flight_number": 49,
+        "airline": "EmberJet",
+        "origin": "Dublin",
+        "destination": "Auckland",
+        "departure_date": "15.08.2026",
+        "delay_minutes": 8,
+        "passengers": 87
+    },
+    {
+        "flight_uuid": "50e5fc7a-e694-43f9-af9d-b63a798bd3e6",
+        "flight_number": 8,
+        "airline": "IronClad Air",
+        "origin": "Lisbon",
+        "destination": "Johannesburg",
+        "departure_date": "14.07.2026",
+        "delay_minutes": 120,
+        "passengers": 81
+    },
+    {
+        "flight_uuid": "344b8c9f-302d-4a98-b51f-ad9e20638bd4",
+        "flight_number": 21,
+        "airline": "LumenJet",
+        "origin": "Prague",
+        "destination": "Cape Town",
+        "departure_date": "15.07.2026",
+        "delay_minutes": 44,
+        "passengers": 64
+    },
+    {
+        "flight_uuid": "39df4b81-cb88-4d6c-8462-7a60a3154dcb",
+        "flight_number": 10,
+        "airline": "CrestLine Aviation",
+        "origin": "Warsaw",
+        "destination": "Cairo",
+        "departure_date": "24.02.2026",
+        "delay_minutes": 5,
+        "passengers": 69
+    },
+    {
+        "flight_uuid": "ba9c0f3b-4e46-46da-831f-0f0bfeddf32b",
+        "flight_number": 3,
+        "airline": "Zephyr Pacific",
+        "origin": "Budapest",
+        "destination": "Nairobi",
+        "departure_date": "30.06.2026",
+        "delay_minutes": 56,
+        "passengers": 78
+    },
+    {
+        "flight_uuid": "e6634253-016b-41b2-a7d7-53fe7e8f7692",
+        "flight_number": 29,
+        "airline": "Aurora Skies",
+        "origin": "Athens",
+        "destination": "Casablanca",
+        "departure_date": "18.06.2026",
+        "delay_minutes": 62,
+        "passengers": 61
+    },
+    {
+        "flight_uuid": "73d3c951-3428-4ef4-82b5-061792a32e52",
+        "flight_number": 33,
+        "airline": "FalconBridge Air",
+        "origin": "Vienna",
+        "destination": "Osaka",
+        "departure_date": "23.04.2026",
+        "delay_minutes": 118,
+        "passengers": 42
+    },
+    {
+        "flight_uuid": "4141e034-48dd-47eb-8a5c-2cf1b0b89918",
+        "flight_number": 50,
+        "airline": "Aurora Skies",
+        "origin": "Lisbon",
+        "destination": "Beijing",
+        "departure_date": "08.06.2026",
+        "delay_minutes": 80,
+        "passengers": 115
+    },
+    {
+        "flight_uuid": "0b35578a-f5da-4287-b85e-ff48ce99a8f8",
+        "flight_number": 44,
+        "airline": "FalconBridge Air",
+        "origin": "Prague",
+        "destination": "Shanghai",
+        "departure_date": "01.10.2026",
+        "delay_minutes": 11,
+        "passengers": 57
+    },
+    {
+        "flight_uuid": "d93966dd-6cd0-4496-96ec-77f56f43052c",
+        "flight_number": 29,
+        "airline": "NorthPulse Airlines",
+        "origin": "Warsaw",
+        "destination": "Sydney",
+        "departure_date": "24.06.2026",
+        "delay_minutes": 58,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "ad79a8e2-1df1-4a3a-a9a6-ba319c2f4ba5",
+        "flight_number": 14,
+        "airline": "SilverArc Airways",
+        "origin": "Budapest",
+        "destination": "Melbourne",
+        "departure_date": "10.10.2026",
+        "delay_minutes": 112,
+        "passengers": 46
+    },
+    {
+        "flight_uuid": "6a6e9638-4e65-4dba-8cdd-30f551c01b69",
+        "flight_number": 28,
+        "airline": "SkyForge Airlines",
+        "origin": "Prague",
+        "destination": "Santiago",
+        "departure_date": "17.05.2026",
+        "delay_minutes": 20,
+        "passengers": 62
+    },
+    {
+        "flight_uuid": "ba85df0a-af47-47d9-89ab-c629087b2fc9",
+        "flight_number": 41,
+        "airline": "NovaWing",
+        "origin": "Warsaw",
+        "destination": "Dubai",
+        "departure_date": "22.09.2026",
+        "delay_minutes": 51,
+        "passengers": 38
+    },
+    {
+        "flight_uuid": "bf9ee047-da85-48ba-b2f4-f8850fcf27a6",
+        "flight_number": 39,
+        "airline": "BlueOrbit Airways",
+        "origin": "Budapest",
+        "destination": "Doha",
+        "departure_date": "25.11.2026",
+        "delay_minutes": 5,
+        "passengers": 55
+    },
+    {
+        "flight_uuid": "196f8b9b-c3ad-484e-9571-9f0f61b30dba",
+        "flight_number": 10,
+        "airline": "IronClad Air",
+        "origin": "Athens",
+        "destination": "Riyadh",
+        "departure_date": "18.03.2026",
+        "delay_minutes": 103,
+        "passengers": 72
+    },
+    {
+        "flight_uuid": "862bd278-b48a-4b4a-8bf2-16d946e3475c",
+        "flight_number": 25,
+        "airline": "TitanWing",
+        "origin": "Vienna",
+        "destination": "Tel Aviv",
+        "departure_date": "10.04.2026",
+        "delay_minutes": 26,
+        "passengers": 30
+    },
+    {
+        "flight_uuid": "d5c4f97c-d0c0-454d-bda5-38fe79d30c84",
+        "flight_number": 43,
+        "airline": "EmberJet",
+        "origin": "Zurich",
+        "destination": "Mumbai",
+        "departure_date": "12.06.2026",
+        "delay_minutes": 96,
+        "passengers": 38
+    },
+    {
+        "flight_uuid": "249cb58d-f186-4788-8bc4-be0a5aa30121",
+        "flight_number": 18,
+        "airline": "Zephyr Pacific",
+        "origin": "Stockholm",
+        "destination": "Delhi",
+        "departure_date": "20.01.2026",
+        "delay_minutes": 23,
+        "passengers": 99
+    },
+    {
+        "flight_uuid": "6f28fb35-2fb2-4201-acc9-e9c7e492a465",
+        "flight_number": 46,
+        "airline": "Aurora Skies",
+        "origin": "Oslo",
+        "destination": "Sydney",
+        "departure_date": "11.08.2026",
+        "delay_minutes": 50,
+        "passengers": 65
+    }
+]
